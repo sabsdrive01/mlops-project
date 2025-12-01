@@ -26,3 +26,9 @@ git remote add origin https://github.com/sabsdrive01/mlops-project.git
 git push -u origin main
 ```
 
+
+```bash
+git add . → stage files
+git commit -m "message" → commit files
+git push origin main → push to remote
+```
